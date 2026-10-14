@@ -4,8 +4,7 @@ PLAST searches for high-scoring local alignments between DNA query sequences and
 
 The workflow can either
 
-- build a new pangenome graph from reference sequences and/or read
-  sequences,
+- build a new pangenome graph from reference sequences and/or read sequences,
 - build a PLAST index for an existing graph,
 - search an existing graph, or
 - build a graph and subsequently search it.
