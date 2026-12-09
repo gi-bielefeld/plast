@@ -350,7 +350,7 @@ We recommend to have a look at the [FAQs of Bifrost](https://github.com/pmelsted
 
 PLAST is provided as a service of the [German Network for Bioinformatics Infrastructure (de.NBI)](https://www.denbi.de/).
 
-For any question, feedback or problem, please feel free to file an issue on [Github](https://github.com/gi-bielefeld/plast) or [contact](mailto:pangenomics-service@cebitec.uni-bielefeld.de) the developers and we will get back to you as soon as possible.
+For any question, feedback or problem, please feel free to file an issue on [Github](https://github.com/gi-bielefeld/plast) or [contact](mailto:plast-service@cebitec.uni-bielefeld.de) the developers and we will get back to you as soon as possible.
 
 ## Licenses
 
