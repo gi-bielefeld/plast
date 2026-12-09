@@ -1,5 +1,9 @@
 # Changelog
 
+* Unreleased
+  - Changed support e-mail address
+  - ... TODO: Update before next release!
+
 * v0.2.0 (04-07-2021)
   - Usage of arbitrary scores is now enabled.
   - Hits with invalid offsets are now moved to successive unitigs and kept even 
